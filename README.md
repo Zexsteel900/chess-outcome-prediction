@@ -28,30 +28,6 @@ pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
 pip install -r requirements.txt
 ```
 
-Check the GPU with `python -c "import torch; print(torch.cuda.is_available())"`.
-
-## Reproducing the results
-
-Run every command from the repository root, in this order. Approximate run times are for
-the machine above.
-
-| Step | Command | Output | Time |
-|---|---|---|---|
-| 1. Download data | `python src/download_small_lichess.py --month 2026-10 --games 200000 --out data/raw/lichess_blitz_2026-10_200000.pgn` | 200,000 filtered blitz games (≈480 MB PGN) | depends on network |
-| 2. Build dataset | `python src/build_dataset.py` | `data/processed/parsed_games.csv` (parse cache), `features_move{10,20,30}.csv`, `boards_move{10,20,30}.npy`, `results/metrics/class_counts.csv` | ≈2 min |
-| 3. Train/test split | `python src/split.py` | `data/processed/{train,test}_ids.txt`, `results/metrics/class_counts_split.csv` | seconds |
-| 4. Baselines | `python src/baselines.py` | majority + Elo metrics | seconds |
-| 5. Classical models | `python src/train_sklearn.py --model all` | LR, RF, SVM: CV results + test metrics | ≈10 min |
-| 6. Neural networks | `python src/train_torch.py --model all` | MLP, CNN: CV results + test metrics | ≈30 min on GPU |
-| 7. Collect metrics | `python src/evaluate.py` | `results/metrics/test_metrics.csv`, confusion matrices | seconds |
-| 8. Analyses | `python src/analysis.py` | checkpoint plot, validation curves, ablation, McNemar, fixed-population check, bootstrap CIs | ≈20 s |
-| 9. Robustness data (optional) | `python src/download_small_lichess.py --month 2026-09 --games 50000 --out data/raw/lichess_blitz_2026-09_50000.pgn` | 50,000 September 2026 games | ≈1–2 min |
-| 10. Robustness check (optional) | `python src/robustness.py` | October models evaluated on September games: `results/metrics/robustness.csv`, `results/figures/robustness.png` | ≈3 min |
-
-`train_sklearn.py` and `train_torch.py` accept `--model` (one model or `all`) and
-`--stage tune|final|all`, so tuning and the final fits can be run separately
-(`--stage final` reuses `results/cv/<model>_best_params.json`).
-
 The download script keeps the *first* 200,000 games of the October 2026 archive that pass
 its filters, so the dataset is deterministic. All random steps use seed 42; scikit-learn
 results reproduce exactly, while GPU training can differ in the last digits across
