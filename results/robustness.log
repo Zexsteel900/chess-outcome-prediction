@@ -1,0 +1,48 @@
+[      rf | move 20] macroF1=0.4276 acc=0.5842 logloss=0.8451 recall(B/D/W)=0.620/0.056/0.604
+  parsed 25,000 games (8 s)
+  parsed 50,000 games (11 s)
+Parsed 50,000 games in 11 s (skipped 0 invalid/non-standard, 0 duplicate IDs)
+September games: 50,000 (0 overlap with October removed)
+[majority | move 10] macroF1=0.2206 acc=0.4945 logloss=  n/a  recall(B/D/W)=0.000/0.000/1.000
+[     elo | move 10] macroF1=0.3626 acc=0.5324 logloss=  n/a  recall(B/D/W)=0.566/0.000/0.547
+[      lr | move 10] macroF1=0.3449 acc=0.4039 logloss=1.0673 recall(B/D/W)=0.388/0.407/0.418
+[     svm | move 10] macroF1=0.3490 acc=0.4296 logloss=0.8281 recall(B/D/W)=0.387/0.270/0.483
+[      rf | move 10] macroF1=0.3777 acc=0.5300 logloss=0.9230 recall(B/D/W)=0.537/0.031/0.566
+[     mlp | move 10] macroF1=0.3727 acc=0.4633 logloss=1.0532 recall(B/D/W)=0.472/0.265/0.473
+[     cnn | move 10] macroF1=0.3501 acc=0.4210 logloss=1.0698 recall(B/D/W)=0.433/0.330/0.417
+[majority | move 20] macroF1=0.2181 acc=0.4863 logloss=  n/a  recall(B/D/W)=0.000/0.000/1.000
+[     elo | move 20] macroF1=0.3619 acc=0.5297 logloss=  n/a  recall(B/D/W)=0.567/0.000/0.547
+[      lr | move 20] macroF1=0.4082 acc=0.4849 logloss=1.0248 recall(B/D/W)=0.470/0.406/0.507
+[     svm | move 20] macroF1=0.4022 acc=0.4930 logloss=0.8079 recall(B/D/W)=0.527/0.284/0.481
+[      rf | move 20] macroF1=0.4264 acc=0.5871 logloss=0.8434 recall(B/D/W)=0.617/0.048/0.612
+[     mlp | move 20] macroF1=0.4073 acc=0.4806 logloss=1.0215 recall(B/D/W)=0.492/0.424/0.475
+[     cnn | move 20] macroF1=0.4071 acc=0.4836 logloss=1.0169 recall(B/D/W)=0.478/0.399/0.497
+[majority | move 30] macroF1=0.2144 acc=0.4741 logloss=  n/a  recall(B/D/W)=0.000/0.000/1.000
+[     elo | move 30] macroF1=0.3560 acc=0.5160 logloss=  n/a  recall(B/D/W)=0.566/0.000/0.541
+[      lr | move 30] macroF1=0.4535 acc=0.5193 logloss=0.9820 recall(B/D/W)=0.515/0.467/0.530
+[     svm | move 30] macroF1=0.4582 acc=0.5332 logloss=0.7983 recall(B/D/W)=0.549/0.412/0.535
+[      rf | move 30] macroF1=0.4620 acc=0.6247 logloss=0.8069 recall(B/D/W)=0.677/0.058/0.655
+[     mlp | move 30] macroF1=0.4756 acc=0.5557 logloss=0.9495 recall(B/D/W)=0.603/0.416/0.530
+[     cnn | move 30] macroF1=0.4577 acc=0.5251 logloss=0.9826 recall(B/D/W)=0.498/0.468/0.560
+   model  checkpoint  macro_f1_oct  accuracy_oct  macro_f1_sep  accuracy_sep  recall_draw_sep  n_sep  macro_f1_change  accuracy_change
+majority          10        0.2207        0.4948        0.2206        0.4945           0.0000  48212          -0.0001          -0.0004
+majority          20        0.2183        0.4870        0.2181        0.4863           0.0000  41098          -0.0002          -0.0007
+majority          30        0.2150        0.4760        0.2144        0.4741           0.0000  27777          -0.0006          -0.0019
+     elo          10        0.3585        0.5263        0.3626        0.5324           0.0000  48212           0.0040           0.0061
+     elo          20        0.3571        0.5224        0.3619        0.5297           0.0000  41098           0.0048           0.0073
+     elo          30        0.3528        0.5108        0.3560        0.5160           0.0000  27777           0.0032           0.0053
+      lr          10        0.3397        0.3965        0.3449        0.4039           0.4069  48212           0.0052           0.0074
+      lr          20        0.4045        0.4796        0.4082        0.4849           0.4058  41098           0.0037           0.0053
+      lr          30        0.4522        0.5161        0.4535        0.5193           0.4667  27777           0.0013           0.0032
+     svm          10        0.3465        0.4241        0.3490        0.4296           0.2696  48212           0.0025           0.0055
+     svm          20        0.4018        0.4900        0.4022        0.4930           0.2839  41098           0.0004           0.0030
+     svm          30        0.4581        0.5308        0.4582        0.5332           0.4118  27777           0.0001           0.0024
+      rf          10        0.3794        0.5227        0.3777        0.5300           0.0314  48212          -0.0017           0.0073
+      rf          20        0.4276        0.5842        0.4264        0.5871           0.0485  41098          -0.0012           0.0030
+      rf          30        0.4640        0.6256        0.4620        0.6247           0.0575  27777          -0.0020          -0.0009
+     mlp          10        0.3693        0.4551        0.3727        0.4633           0.2647  48212           0.0035           0.0082
+     mlp          20        0.4046        0.4753        0.4073        0.4806           0.4243  41098           0.0027           0.0053
+     mlp          30        0.4761        0.5533        0.4756        0.5557           0.4156  27777          -0.0005           0.0024
+     cnn          10        0.3472        0.4137        0.3501        0.4210           0.3299  48212           0.0029           0.0073
+     cnn          20        0.4052        0.4802        0.4071        0.4836           0.3988  41098           0.0019           0.0034
+     cnn          30        0.4525        0.5165        0.4577        0.5251           0.4683  27777           0.0052           0.0085

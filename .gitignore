@@ -1,0 +1,15 @@
+# data (never commit; rebuild with the commands in README.md)
+data/
+*.pgn
+*.pgn.zst
+# large / regenerable artifacts
+results/models/
+results/predictions/
+*.npy
+# python / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+

@@ -1,0 +1,28 @@
+{
+  "model": "elo",
+  "checkpoint": 10,
+  "macro_f1": 0.35854053123683033,
+  "accuracy": 0.5263034715901703,
+  "log_loss": null,
+  "recall_black": 0.5580937376920048,
+  "recall_draw": 0.0,
+  "recall_white": 0.5423301276998266,
+  "confusion_matrix": [
+    [
+      9919,
+      0,
+      7854
+    ],
+    [
+      853,
+      0,
+      800
+    ],
+    [
+      8709,
+      0,
+      10320
+    ]
+  ],
+  "n_test": 38455
+}

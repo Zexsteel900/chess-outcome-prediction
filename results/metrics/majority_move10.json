@@ -1,0 +1,29 @@
+{
+  "model": "majority",
+  "checkpoint": 10,
+  "macro_f1": 0.22068749565096377,
+  "accuracy": 0.49483812248082176,
+  "log_loss": 0.840114245783418,
+  "recall_black": 0.0,
+  "recall_draw": 0.0,
+  "recall_white": 1.0,
+  "confusion_matrix": [
+    [
+      0,
+      0,
+      17773
+    ],
+    [
+      0,
+      0,
+      1653
+    ],
+    [
+      0,
+      0,
+      19029
+    ]
+  ],
+  "n_test": 38455,
+  "predicted_class": 2
+}

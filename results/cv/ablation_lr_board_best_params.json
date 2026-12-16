@@ -1,0 +1,10 @@
+{
+  "model": "ablation_lr_board",
+  "best_params": {
+    "C": 1
+  },
+  "best_cv_macro_f1": 0.39947579546735357,
+  "n_train": 130769,
+  "tune_checkpoint": 20,
+  "seconds": 0.6
+}

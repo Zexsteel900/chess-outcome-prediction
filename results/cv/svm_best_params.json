@@ -1,0 +1,11 @@
+{
+  "model": "svm",
+  "best_params": {
+    "C": 1,
+    "gamma": 0.1
+  },
+  "best_cv_macro_f1": 0.40741927034660746,
+  "n_train": 20000,
+  "tune_checkpoint": 20,
+  "seconds": 138.1
+}

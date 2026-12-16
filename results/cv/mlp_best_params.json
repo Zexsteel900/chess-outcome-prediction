@@ -1,0 +1,12 @@
+{
+  "model": "mlp",
+  "best_params": {
+    "width": 64,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.0
+  },
+  "best_cv_macro_f1": 0.41737452772303474,
+  "n_train": 130769,
+  "tune_checkpoint": 20
+}

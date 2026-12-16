@@ -1,0 +1,20 @@
+  parsed 25,000 games (10 s)
+  parsed 50,000 games (16 s)
+  parsed 75,000 games (22 s)
+  parsed 100,000 games (28 s)
+  parsed 125,000 games (34 s)
+  parsed 150,000 games (40 s)
+  parsed 175,000 games (46 s)
+  parsed 200,000 games (51 s)
+Parsed 200,000 games in 51 s (skipped 0 invalid/non-standard, 0 duplicate IDs)
+Saved parse cache -> data/processed/parsed_games.csv
+move 10: 192,406 positions, boards (192406, 12, 8, 8) (31 s)
+move 20: 163,377 positions, boards (163377, 12, 8, 8) (24 s)
+move 30: 110,036 positions, boards (110036, 12, 8, 8) (14 s)
+
+Class counts per checkpoint:
+      set      n  Black win  Black win %  Draw  Draw %  White win  White win %
+all games 200000      92206        46.10  8333    4.17      99461        49.73
+  move 10 192406      88827        46.17  8245    4.29      95334        49.55
+  move 20 163377      75475        46.20  8100    4.96      79802        48.85
+  move 30 110036      49918        45.37  7693    6.99      52425        47.64

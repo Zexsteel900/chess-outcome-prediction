@@ -1,0 +1,41 @@
+device: cuda (NVIDIA GeForce RTX 5060 Laptop GPU)
+[mlp]  1/16 {'width': 64, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.4139 +/- 0.0046 (best epoch ~7, 63 s)
+[mlp]  2/16 {'width': 64, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.4134 +/- 0.0055 (best epoch ~8, 75 s)
+[mlp]  3/16 {'width': 64, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.4132 +/- 0.0023 (best epoch ~16, 67 s)
+[mlp]  4/16 {'width': 64, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.4126 +/- 0.0022 (best epoch ~16, 42 s)
+[mlp]  5/16 {'width': 64, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.4174 +/- 0.0032 (best epoch ~10, 26 s)
+[mlp]  6/16 {'width': 64, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.4171 +/- 0.0030 (best epoch ~10, 28 s)
+[mlp]  7/16 {'width': 64, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.4155 +/- 0.0034 (best epoch ~20, 48 s)
+[mlp]  8/16 {'width': 64, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.4160 +/- 0.0031 (best epoch ~20, 43 s)
+[mlp]  9/16 {'width': 128, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.4099 +/- 0.0044 (best epoch ~5, 16 s)
+[mlp] 10/16 {'width': 128, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.4144 +/- 0.0072 (best epoch ~6, 20 s)
+[mlp] 11/16 {'width': 128, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.4078 +/- 0.0040 (best epoch ~9, 26 s)
+[mlp] 12/16 {'width': 128, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.4082 +/- 0.0038 (best epoch ~9, 28 s)
+[mlp] 13/16 {'width': 128, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.4109 +/- 0.0038 (best epoch ~10, 23 s)
+[mlp] 14/16 {'width': 128, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.4113 +/- 0.0034 (best epoch ~10, 23 s)
+[mlp] 15/16 {'width': 128, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.4105 +/- 0.0029 (best epoch ~9, 26 s)
+[mlp] 16/16 {'width': 128, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.4117 +/- 0.0047 (best epoch ~13, 32 s)
+[mlp] best CV macro-F1 0.4174 with {'width': 64, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0.0}
+[     mlp | move 10] macroF1=0.3693 acc=0.4551 logloss=1.0569 recall(B/D/W)=0.462/0.288/0.463
+[     mlp | move 20] macroF1=0.4046 acc=0.4753 logloss=1.0263 recall(B/D/W)=0.489/0.431/0.467
+[     mlp | move 30] macroF1=0.4761 acc=0.5533 logloss=0.9509 recall(B/D/W)=0.602/0.424/0.525
+[cnn]  1/16 {'channels': 32, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.3932 +/- 0.0117 (best epoch ~4, 20 s)
+[cnn]  2/16 {'channels': 32, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.3969 +/- 0.0092 (best epoch ~5, 22 s)
+[cnn]  3/16 {'channels': 32, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.3952 +/- 0.0034 (best epoch ~8, 38 s)
+[cnn]  4/16 {'channels': 32, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.3973 +/- 0.0091 (best epoch ~9, 61 s)
+[cnn]  5/16 {'channels': 32, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.3902 +/- 0.0079 (best epoch ~5, 41 s)
+[cnn]  6/16 {'channels': 32, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.3926 +/- 0.0038 (best epoch ~5, 44 s)
+[cnn]  7/16 {'channels': 32, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.3957 +/- 0.0110 (best epoch ~10, 60 s)
+[cnn]  8/16 {'channels': 32, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.3934 +/- 0.0101 (best epoch ~10, 62 s)
+[cnn]  9/16 {'channels': 64, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.3798 +/- 0.0092 (best epoch ~4, 47 s)
+[cnn] 10/16 {'channels': 64, 'dropout': 0.1, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.3904 +/- 0.0107 (best epoch ~5, 48 s)
+[cnn] 11/16 {'channels': 64, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.3891 +/- 0.0057 (best epoch ~7, 48 s)
+[cnn] 12/16 {'channels': 64, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.3890 +/- 0.0078 (best epoch ~8, 93 s)
+[cnn] 13/16 {'channels': 64, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0} -> CV macro-F1 0.3907 +/- 0.0098 (best epoch ~4, 21 s)
+[cnn] 14/16 {'channels': 64, 'dropout': 0.3, 'lr': 0.001, 'weight_decay': 0.0001} -> CV macro-F1 0.3942 +/- 0.0091 (best epoch ~5, 22 s)
+[cnn] 15/16 {'channels': 64, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0} -> CV macro-F1 0.3916 +/- 0.0134 (best epoch ~7, 27 s)
+[cnn] 16/16 {'channels': 64, 'dropout': 0.3, 'lr': 0.0003, 'weight_decay': 0.0001} -> CV macro-F1 0.3902 +/- 0.0126 (best epoch ~9, 33 s)
+[cnn] best CV macro-F1 0.3973 with {'channels': 32, 'dropout': 0.1, 'lr': 0.0003, 'weight_decay': 0.0001}
+[     cnn | move 10] macroF1=0.3472 acc=0.4137 logloss=1.0726 recall(B/D/W)=0.430/0.364/0.402
+[     cnn | move 20] macroF1=0.4052 acc=0.4802 logloss=1.0208 recall(B/D/W)=0.474/0.399/0.494
+[     cnn | move 30] macroF1=0.4525 acc=0.5165 logloss=0.9860 recall(B/D/W)=0.492/0.469/0.547

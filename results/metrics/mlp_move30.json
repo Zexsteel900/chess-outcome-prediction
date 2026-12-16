@@ -1,0 +1,38 @@
+{
+  "model": "mlp",
+  "checkpoint": 30,
+  "macro_f1": 0.476089072891219,
+  "accuracy": 0.5532621050238691,
+  "log_loss": 0.9508527548108227,
+  "recall_black": 0.602221555088562,
+  "recall_draw": 0.42400521852576645,
+  "recall_white": 0.5254561085108416,
+  "confusion_matrix": [
+    [
+      6018,
+      1975,
+      2000
+    ],
+    [
+      478,
+      650,
+      405
+    ],
+    [
+      2717,
+      2251,
+      5501
+    ]
+  ],
+  "n_test": 21995,
+  "best_params": {
+    "width": 64,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.0
+  },
+  "n_train": 79236,
+  "epochs_trained": 20,
+  "best_epoch": 15,
+  "fit_seconds": 5.2
+}

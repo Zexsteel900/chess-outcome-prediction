@@ -1,0 +1,34 @@
+{
+  "model": "rf",
+  "checkpoint": 20,
+  "macro_f1": 0.42757391082655616,
+  "accuracy": 0.5841511285574092,
+  "log_loss": 0.845122835861614,
+  "recall_black": 0.6198292408498246,
+  "recall_draw": 0.05562422744128554,
+  "recall_white": 0.604055160254392,
+  "confusion_matrix": [
+    [
+      9365,
+      307,
+      5437
+    ],
+    [
+      787,
+      90,
+      741
+    ],
+    [
+      5947,
+      341,
+      9593
+    ]
+  ],
+  "n_test": 32608,
+  "best_params": {
+    "max_depth": 20,
+    "n_estimators": 300
+  },
+  "n_train": 130769,
+  "fit_seconds": 7.6
+}

@@ -1,0 +1,5 @@
+Fitting 5 folds for each of 6 candidates, totalling 30 fits
+[rf] best CV macro-F1 0.4244 with {'max_depth': 20, 'n_estimators': 300} (107.8 s)
+[      rf | move 10] macroF1=0.3794 acc=0.5227 logloss=0.9296 recall(B/D/W)=0.527/0.047/0.560
+[      rf | move 20] macroF1=0.4276 acc=0.5842 logloss=0.8451 recall(B/D/W)=0.620/0.056/0.604
+[      rf | move 30] macroF1=0.4640 acc=0.6256 logloss=0.8103 recall(B/D/W)=0.679/0.059/0.658

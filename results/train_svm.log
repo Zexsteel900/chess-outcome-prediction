@@ -1,0 +1,5 @@
+Fitting 5 folds for each of 9 candidates, totalling 45 fits
+[svm] best CV macro-F1 0.4074 with {'C': 1, 'gamma': 0.1} (138.1 s)
+[     svm | move 10] macroF1=0.3465 acc=0.4241 logloss=0.8307 recall(B/D/W)=0.382/0.288/0.475
+[     svm | move 20] macroF1=0.4018 acc=0.4900 logloss=0.8121 recall(B/D/W)=0.525/0.297/0.476
+[     svm | move 30] macroF1=0.4581 acc=0.5308 logloss=0.8006 recall(B/D/W)=0.543/0.414/0.536

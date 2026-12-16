@@ -1,0 +1,10 @@
+{
+  "model": "lr",
+  "best_params": {
+    "C": 0.01
+  },
+  "best_cv_macro_f1": 0.40602821803869027,
+  "n_train": 130769,
+  "tune_checkpoint": 20,
+  "seconds": 5.5
+}

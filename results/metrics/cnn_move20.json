@@ -1,0 +1,38 @@
+{
+  "model": "cnn",
+  "checkpoint": 20,
+  "macro_f1": 0.40522262637101925,
+  "accuracy": 0.4801889106967615,
+  "log_loss": 1.020804943386752,
+  "recall_black": 0.47402210602951883,
+  "recall_draw": 0.39864029666254636,
+  "recall_white": 0.494364334739626,
+  "confusion_matrix": [
+    [
+      7162,
+      3813,
+      4134
+    ],
+    [
+      476,
+      645,
+      497
+    ],
+    [
+      4159,
+      3871,
+      7851
+    ]
+  ],
+  "n_test": 32608,
+  "best_params": {
+    "channels": 32,
+    "dropout": 0.1,
+    "lr": 0.0003,
+    "weight_decay": 0.0001
+  },
+  "n_train": 117692,
+  "epochs_trained": 13,
+  "best_epoch": 8,
+  "fit_seconds": 6.1
+}

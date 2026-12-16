@@ -1,0 +1,11 @@
+{
+  "model": "rf",
+  "best_params": {
+    "max_depth": 20,
+    "n_estimators": 300
+  },
+  "best_cv_macro_f1": 0.4244461056694607,
+  "n_train": 130769,
+  "tune_checkpoint": 20,
+  "seconds": 107.8
+}
